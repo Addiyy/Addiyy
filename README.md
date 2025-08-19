@@ -12,28 +12,29 @@
 ---
 
 ## 🛠️ Tech Stack  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)  
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)  
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)  
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=database&logoColor=white)  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) 
+<br/>
+![JavaScript](https://img.shields.io/badge/JavaScript-grey?style=for-the-badge&logo=javascript)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)  ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)  ![Express.js](https://img.shields.io/badge/Express.js-blue?style=for-the-badge&logo=Express)
+<br/>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=Java)  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-025E8C?style=for-the-badge&logo=db&logoColor=white) 
+![MongoDB](https://img.shields.io/badge/MongoDB-025E84?style=for-the-badge&logo=db&logoColor=white) 
 
 ---
 
 ## 📌 Featured Projects  
-- 🧠 [Breast Cancer Classification](https://github.com/YourUserName/Breast-Cancer-Classification) – Neural network to classify tumors  
-- 🚗 [Car Price Prediction](https://github.com/YourUserName/Car-Price-Prediction) – ML model for price estimation  
-- 📈 [Gold Price Prediction](https://github.com/YourUserName/Gold-Price-Prediction) – Time series forecasting  
-- ⚖️ [Patent Generator](https://github.com/YourUserName/Patent-Generator) – AI-enhanced patent drafting tool  
-- 🌐 [Property Filter App](https://github.com/YourUserName/Property-Filter) – Node.js + React property listing filter  
+- ⚖️ [Patent Generator](https://github.com/Addiyy/bedNbreakfast) – AI-enhanced patent drafting tool  
+- 🌐 [airbnb clone](https://github.com/Addiyy/bedNbreakfast) – Node.js + React property listing filter
+- 🧠 [Drone Manager](https://github.com/Addiyy/drone-manager) – Drone Managing Application 
+- 🚗 [Car Price Prediction](https://github.com/Addiyy/Car-Price-Prediction) – ML model for price estimation  
 
 ---
 
 ## 📊 GitHub Stats  
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=YourUserName&show_icons=true&theme=tokyonight)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YourUserName&layout=compact&theme=tokyonight)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YourUserName&theme=tokyonight)  
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Addiyy&show_icons=true&theme=tokyonight)  
+<!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Addiy&layout=compact&theme=tokyonight)  -->
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Addiyy&theme=tokyonight)  
 
 ---
 
